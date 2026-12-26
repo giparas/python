@@ -1,0 +1,6 @@
+time,username,result
+09:00,alex,failed
+09:01,maria,failed
+09:02,alex,failed
+09:03,maria,success
+09:04,alex,failed
